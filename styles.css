@@ -166,3 +166,9 @@ body{padding-top:68px}
 .teaching-gallery figcaption{font-size:.74rem;line-height:1.4}
 @media(max-width:1000px){.teaching-card{grid-template-columns:1fr}.teaching-gallery{max-width:360px}}
 @media(max-width:420px){.teaching-gallery{gap:10px}.teaching-gallery .poster-button img{height:180px}}
+
+/* Three compact Community Chest photographs in one row. */
+.community-gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:2px 0 24px;align-items:start}
+.community-gallery .project-photo{min-width:0;margin:0}
+.community-gallery .poster-button img{width:100%;height:auto;aspect-ratio:4/3;object-fit:contain;background:#f3f5f7}
+.community-gallery figcaption{font-size:.72rem;line-height:1.4}

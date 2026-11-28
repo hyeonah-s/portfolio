@@ -14,3 +14,5 @@ index.html만 교체하면 사진과 스타일이 표시되지 않습니다. 패
 index.html, styles.css, scripts/main.js를 함께 덮어써 주세요. 사진은 기존 assets를 유지해도 됩니다.
 
 강의 섹션 업데이트: 두 포스터를 작은 크기로 나란히 배치했습니다. index.html과 styles.css를 함께 교체하세요.
+
+공동모금회 사진 업데이트: index.html, styles.css를 교체하고 assets/community-chest-mascot.jpg, community-chest-seminar.jpg, community-chest-meeting.jpg를 assets 폴더에 추가하세요.
