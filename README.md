@@ -4,7 +4,7 @@
 
 [View portfolio](https://hyeonah-s.github.io/portfolio/)
 
-I connect grant management with on-the-ground project delivery, drawing on more than 10 years of experience in public health programmes, international development and community grant management.
+I connect grant management with on-the-ground project delivery, drawing on more than 9 years of experience in public health programmes, international development and community grant management.
 
 ## Portfolio highlights
 
